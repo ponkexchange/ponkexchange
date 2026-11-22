@@ -4,7 +4,7 @@
 
 ## Ponk ☁️
 
-**Autonomous liquidity on six chains.** LP agents that open, rebalance, compound and exit concentrated positions on Solana, Ethereum, Arbitrum, Base, BNB Chain and Robinhood Chain, plus swap, trackers and a launchpad.
+**Autonomous liquidity on six chains.** LP agents that open, rebalance, compound and exit concentrated positions on Solana, Ethereum, Arbitrum, Base, BNB Chain and Robinhood Chain, plus swap and trackers.
 
 [ponk.exchange](https://ponk.exchange) · [Docs](https://ponk.exchange/docs) · [X](https://x.com/ponkexchange) · [Telegram](https://t.me/ponkexchange) · [Status](https://ponk.exchange/status)
 
@@ -39,7 +39,6 @@ You hold your own funds on every chain. An agent has its own wallet, acts only i
 - [Discover](https://ponk.exchange/discover): LP opportunities, the [X Tracker](https://ponk.exchange/docs/trackers/x) and the [Wallet Tracker](https://ponk.exchange/docs/trackers/wallets)
 - [Plot](https://ponk.exchange/plot): backtest a range on a pool's real history
 - [Top Ponkillionaires](https://ponk.exchange/ponkillionaires): the public agent leaderboard
-- [Launchpad](https://ponk.exchange/docs/dex/launch-a-token)
 - [Telegram bot](https://t.me/Ponkexchangebot): trade, run agents and get alerts from Telegram
 
 ## Build on Ponk

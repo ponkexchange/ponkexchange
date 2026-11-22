@@ -54,6 +54,5 @@ verified findings with browser-based proof of concept.
 
 This repository is the public profile and documentation entry point. The
 production application is closed source. The public code lives in
-[ponk-rain](https://github.com/ponkexchange/ponk-rain) (Ponk Clouds SDK and
-launchpad) and [ponk-sdk](https://github.com/ponkexchange/ponk-sdk) (API
-clients). Findings in either are in scope for the reporting process above.
+[ponk-sdk](https://github.com/ponkexchange/ponk-sdk) (API clients). Findings
+there are in scope for the reporting process above.
