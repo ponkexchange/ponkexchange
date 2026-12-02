@@ -4,7 +4,7 @@
 
 ## Ponk ☁️
 
-**Autonomous liquidity on six chains.** LP agents that open, rebalance, compound and exit concentrated positions on Solana, Ethereum, Arbitrum, Base, BNB Chain and Robinhood Chain, plus swap and trackers.
+**Autonomous liquidity on seven chains.** LP agents that open, rebalance, compound and exit concentrated positions on Solana, Ethereum, Arbitrum, Base, BNB Chain, Robinhood Chain and Elysium, plus perpetuals agents on Hyperliquid, swap and trackers.
 
 [ponk.exchange](https://ponk.exchange) · [Docs](https://ponk.exchange/docs) · [X](https://x.com/ponkexchange) · [Telegram](https://t.me/ponkexchange) · [Status](https://ponk.exchange/status)
 
@@ -18,8 +18,9 @@
 | Base | Aerodrome Slipstream, Aerodrome Classic | Runs a range on Slipstream and full range on Classic. Staked in the pool's gauge, the position farms AERO, which the agent harvests and compounds; a staked position earns AERO in place of swap fees, and staking is your choice per agent. |
 | BNB Chain | PancakeSwap v2, v3, Infinity CL | Runs a range on v3 and Infinity CL, full range on v2. A staked v3 position farms CAKE on top of its swap fees, which the agent harvests and compounds. |
 | Robinhood Chain | Uniswap v2, v3, v4 | Runs the same strategies on Robinhood Chain pools, stock token pools included, around the clock. |
+| Elysium | Uniswap v2, v3, v4 | Runs the same strategies on Elysium, Kinetiq's L2 on HyperEVM, with HYPE as gas. Fund with HYPE bridged from HyperEVM through Kinetiq's bridge. |
 
-You hold your own funds on every chain. An agent has its own wallet, acts only inside the mandate you sign, and pays out only to the address that mandate proved. Nothing is bridged: an agent on BNB Chain is funded with BNB, on the other EVM chains with ETH, on Solana with SOL.
+You hold your own funds on every chain. An agent has its own wallet, acts only inside the mandate you sign, and pays out only to the address that mandate proved. Nothing is bridged: an agent on BNB Chain is funded with BNB, on Elysium with HYPE, on the other EVM chains with ETH, on Solana with SOL.
 
 ## Documentation
 
@@ -33,7 +34,7 @@ You hold your own funds on every chain. An agent has its own wallet, acts only i
 
 ## Products
 
-- [LP Agents](https://ponk.exchange/agents): autonomous concentrated liquidity on Meteora, Orca and Raydium on Solana, Uniswap on Ethereum, Arbitrum and Robinhood Chain, PancakeSwap on BNB Chain and Aerodrome on Base, with CAKE and AERO farming where the venue pays it
+- [LP Agents](https://ponk.exchange/agents): autonomous concentrated liquidity on Meteora, Orca and Raydium on Solana, Uniswap on Ethereum, Arbitrum, Robinhood Chain and Elysium, PancakeSwap on BNB Chain and Aerodrome on Base, with CAKE and AERO farming where the venue pays it
 - [Ponk Copilot](https://ponk.exchange/docs/agents/copilot): one sentence to a planned fleet of agents on one chain or several, "I have $200, put it in the top 5 BNB pools"
 - [Swap](https://ponk.exchange): market, limit, DCA and TP/SL
 - [Discover](https://ponk.exchange/discover): LP opportunities, the [X Tracker](https://ponk.exchange/docs/trackers/x) and the [Wallet Tracker](https://ponk.exchange/docs/trackers/wallets)
